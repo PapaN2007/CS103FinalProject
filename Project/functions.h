@@ -9,7 +9,7 @@ int playCoinFlip(int bet);
 int playOddEven(int bet);
 int playDiceDuel(int bet);
 int playLuckyNumber(int bet);
-int playHigherLower(int bet);
+int playBlackjack(int bet);
 int playRPS(int bet);
 int playSlots(int bet);
 int playClaw(int bet);

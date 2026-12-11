@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 #include "functions.h"
 #include <iostream>
 #include <cstdlib>
@@ -143,4 +144,6 @@ void printStartMenu() {
     cout << "=================================\n";
     cout << "Enter your choice: ";
 }
+=======
+>>>>>>> 3f8dfbd9d54e813807782f1f8cd4f3ca32d48104
 
