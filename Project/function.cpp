@@ -4,6 +4,8 @@
 using namespace std;
 
 // GAME 1: COIN FLIP
+// Allows the player to choose Heads or Tails.
+// The player wins if the guess matches the coin result.
 int playCoinFlip(int bet) {
 
     int guess;
@@ -35,6 +37,8 @@ int playCoinFlip(int bet) {
 }
 
 // GAME 2: ODD AND EVEN
+// Allows the player to guess if a random number is odd or even.
+// The player wins if the guess is correct.
 int playOddEven(int bet) {
 
     int guess;
@@ -66,6 +70,8 @@ int playOddEven(int bet) {
 }
 
 // GAME 3: DICE DUEL
+// The player rolls a dice against the computer.
+// The highest number wins.
 int playDiceDuel(int bet) {
 
     cout << endl << "===== DICE DUEL =====" << endl;
@@ -94,6 +100,8 @@ int playDiceDuel(int bet) {
 }
 
 // GAME 4: LUCKY NUMBER
+// The player guesses a number between 1 and 10.
+// The player wins if the guess matches the lucky number.
 int playLuckyNumber(int bet) {
 
     int guess;
@@ -119,6 +127,7 @@ int playLuckyNumber(int bet) {
 }
 
 // DISPLAY GAME TITLE
+// Shows the name of the game and welcomes the player.
 void printTitle() {
 
     cout << endl;
@@ -132,6 +141,8 @@ void printTitle() {
 }
 
 // DISPLAY START MENU
+// Shows the main menu with options to start, get help,
+// view the objective, or exit the game.
 void printStartMenu() {
 
     cout << endl << "========== MAIN MENU ==========" << endl;
@@ -144,6 +155,7 @@ void printStartMenu() {
 }
 
 // DISPLAY GAME OBJECTIVE
+// Explains the purpose of the game and how to win.
 void printObjective() {
 
     cout << endl << "========== GAME OBJECTIVE ==========" << endl;
@@ -165,6 +177,9 @@ void printObjective() {
 }
 
 // DISPLAY MIDDLE MENU
+// Shows the arcade options after starting the game.
+// Allows the player to explore wings, view stats,
+// visit the prize counter, or exit.
 void printMiddleMenu() {
 
     cout << endl << "========== ARCADE MENU ==========" << endl;
@@ -182,6 +197,7 @@ void printMiddleMenu() {
 }
 
 // DISPLAY WINNING SCREEN
+// Shows a congratulations message when the player wins.
 void printWinArt() {
 
     cout << endl;
@@ -204,6 +220,7 @@ void printWinArt() {
 }
 
 // DISPLAY GAME OVER SCREEN
+// Shows a game over message when the player loses.
 void printGameOver() {
 
     cout << endl;
