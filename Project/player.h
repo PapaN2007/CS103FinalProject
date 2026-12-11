@@ -50,3 +50,4 @@ bool Player::checkGameOver() {
     }
 }
 
+ //  make it like a  player class instead of the constructor 
