@@ -1,9 +1,9 @@
 #ifndef FUNCTIONS_H
 #define FUNCTIONS_H
-
 #include "Player.h"
 #include "Wing.h"
 
+// Added all the functions we would need for our game w/ help from claude to organize the functions.
 // games
 int playCoinFlip(int bet);
 int playOddEven(int bet);
