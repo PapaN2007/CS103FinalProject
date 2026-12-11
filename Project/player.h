@@ -4,12 +4,10 @@
 #include <string>
 using namespace std;
 class Player {
-
 private:
     string name;
     int tickets;
     int gamesPlayed;
-
 public:
     // Constructor
     Player(string playerName);
