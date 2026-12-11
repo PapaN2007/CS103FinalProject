@@ -26,7 +26,7 @@ int playRPS(int bet){
     }
     if ((player == 1 && robot == 3) || (player == 2 && robot == 1) || (player == 3 && robot == 2)){
       int payout = (bet * 2);
-      cout << "You have beaten the robot! Your payout is: " << payout << "tickets" << endl;
+      cout << "You have beaten the robot! Your payout is: " << payout << "tickets!!" << endl;
       return payout;
     }else{
       cout << "You have lost :(" << endl;
@@ -42,7 +42,7 @@ int playSlots(int bet){
    cout << "[" << a << "][" << b << "][" << c << "]" << endl;
    if (a == b && b == c){
       int payout = bet * 5;
-      cout << "JACKPOT!!!!! You hit the Grand Prize and won " << payout << "tickets" << endl; 
+      cout << "JACKPOT!!!!! You hit the Grand Prize and won " << payout << " tickets!!" << endl; 
       return payout;
    }else{
       "You lost :( ";
@@ -51,11 +51,20 @@ int playSlots(int bet){
 }
 
 int playClaw(int bet){
-   
+   cout << "The Claw is Dropping...." << endl;
+   if (rand() % 4 == 0){
+      int payout = bet * 3;
+      cout << "BANGGG BANGGG! You grabbed a prize worth " << payout << " tickets!!" << endl;
+      return payout;
+   }else{
+      cout << "Aww man, the claw slipped and your prize fell back down :(" << endl;
+      return 0;
+   }
 }
+
 
 int main() {
    srand(time(0));
-   cout << playSlots(5) << endl;
+   cout << playClaw(5) << endl;
    
 }
