@@ -1,8 +1,7 @@
-
-<<<<<<< HEAD
-#include "functions.h"
 #include <iostream>
 #include <cstdlib>
+
+#include "functions.h"
 using namespace std;
 
 // GAME 1: COIN FLIP
@@ -144,6 +143,5 @@ void printStartMenu() {
     cout << "=================================\n";
     cout << "Enter your choice: ";
 }
-=======
->>>>>>> 3f8dfbd9d54e813807782f1f8cd4f3ca32d48104
+
 
