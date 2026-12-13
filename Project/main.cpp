@@ -62,7 +62,6 @@ int playClaw(int bet){
    }
 }
 
-
 int main() {
    srand(time(0));
    cout << playClaw(5) << endl;
