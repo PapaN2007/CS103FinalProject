@@ -234,7 +234,11 @@ int playRoulette(int bet){
         int payout = bet * 2;
         cout << "Black wins! Your payout is: " << payout << endl;
         return payout;
-    }else if (choice == 3 && number == spin){
+    }else if (choice == 3 && color == "Green"){
+        int payout = bet * 5;
+        cout << "Green wins!!! Your payout is: " << payout << endl;
+        return payout;
+    }else if (choice == 4 && number == spin){
         int payout = bet * 10;
         cout << "BANG EXACT NUMBER! Your payout is: " << payout << endl;
         return payout;

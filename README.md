@@ -17,3 +17,7 @@ A few examples: your user is an astronaut exploring Mars, and she finds a locked
 
 I recommend playing Colossal Cave again, and checking out Choose Your Own Adventure books for inspiration.
 https://github.com/mab253/cpp_fall26/blob/main/final.md#text-based-adventure-game 
+
+*** How to Launch Game:
+g++ main.cpp functions.cpp -o main 
+./main
